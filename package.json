@@ -1,0 +1,14 @@
+{
+  "name": "asychronous-javascript",
+  "version": "1.0.0",
+  "description": "Npm package",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "\"Rustam Khan\"",
+  "license": "ISC",
+  "dependencies": {
+    "superagent": "^10.1.1"
+  }
+}
